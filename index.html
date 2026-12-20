@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="description"
+    content="A delightful coin toss for every little decision. Flip a rupee, dollar, yen and more with Coin Toss.">
+  <title>Coin Toss — Let the coin decide</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Coin Toss home">
+      <span class="brand-mark" aria-hidden="true"><span>₹</span></span>
+      <span>coin toss<span class="brand-period">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+      aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="https://sites.google.com/view/cointossapp/home" target="_blank">Privacy</a>
+      <a href="#collection">The collection</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.toss.cointoss" target="_blank"
+        rel="noreferrer">Get the app <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Small decisions, made delightful</p>
+        <h1 id="hero-title">Heads or tails?<br><span>Make it a moment.</span></h1>
+        <p class="hero-description">For the “you pick” moments, the friendly debates and the tiny decisions that deserve
+          a little drama.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.toss.cointoss"
+            target="_blank" rel="noreferrer">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.4 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2L13 12 4.4 2.6Z" fill="#35c27b" />
+              <path d="m15.2 14.2-2.2-2.2 2.2-2.2 4.4 2.5c.7.4.7 1 0 1.4l-4.4 2.5-2.2-2.2 2.2-1.8Z" fill="#f6c445" />
+              <path d="m4.4 2.6 10.8 6.2-2.2 2.2-8.6-8.4Z" fill="#4da8ff" />
+              <path d="m4.4 21.4 10.8-6.2-2.2-2.2-8.6 8.4Z" fill="#ec6573" />
+            </svg>
+            <span><small>Available on</small>Google Play</span>
+          </a>
+          <a class="text-link" href="#demo">Try a toss <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof"><span class="proof-stars" aria-label="Five stars">★★★★★</span><span>A little flip goes a
+            long way</span></div>
+      </div>
+
+      <div class="hero-demo" id="demo">
+        <div class="demo-glow" aria-hidden="true"></div>
+        <div class="demo-topline"><span class="live-dot"></span> YOUR CALL, YOUR COIN <span class="demo-count">01 /
+            08</span></div>
+        <div class="coin-stage">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="coin-shadow" aria-hidden="true"></div>
+          <div class="coin" id="hero-coin" role="img" aria-label="Indian rupee coin, heads side">
+            <div class="coin-face coin-front">
+              <span class="coin-ring-text" id="coin-country-front">REPUBLIC OF INDIA</span>
+              <span class="coin-symbol" id="coin-symbol">₹</span>
+              <span class="coin-motif" id="coin-motif">✳</span>
+              <span class="coin-bottom" id="coin-denomination">ONE RUPEE</span>
+            </div>
+            <div class="coin-face coin-back">
+              <span class="coin-ring-text" id="coin-country-back">REPUBLIC OF INDIA</span>
+              <span class="coin-number" id="coin-number">1</span>
+              <span class="coin-motif coin-motif-back" id="coin-motif-back">✳</span>
+              <span class="coin-bottom" id="coin-year">2025 · INDIA</span>
+            </div>
+          </div>
+          <span class="spark spark-a" aria-hidden="true">✦</span><span class="spark spark-b" aria-hidden="true">✧</span>
+        </div>
+        <p class="toss-result" id="toss-result" aria-live="polite">Ready when you are.</p>
+        <button class="button toss-button" id="flip-button" type="button"><span class="button-coin">↻</span> Toss the
+          coin</button>
+        <div class="demo-foot"><span>H</span><span class="demo-line"></span><span>T</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Available currency coins">
+      <div class="ticker-track" aria-hidden="true">
+        <span>₹ Indian rupee</span><b>✳</b><span>$ US dollar</span><b>✳</b><span>€ Euro</span><b>✳</b><span>£ British
+          pound</span><b>✳</b><span>¥ Japanese yen</span><b>✳</b><span>CA$ Canadian dollar</span><b>✳</b><span>A$
+          Australian dollar</span><b>✳</b><span>¥ Chinese yuan</span><b>✳</b>
+        <span>₹ Indian rupee</span><b>✳</b><span>$ US dollar</span><b>✳</b><span>€ Euro</span><b>✳</b><span>£ British
+          pound</span><b>✳</b><span>¥ Japanese yen</span><b>✳</b><span>CA$ Canadian dollar</span><b>✳</b><span>A$
+          Australian dollar</span><b>✳</b><span>¥ Chinese yuan</span><b>✳</b>
+      </div>
+    </section>
+
+    <section class="section wrap how-section" id="how" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> The art of leaving it to chance</p>
+        <h2 id="how-title">One little flip.<br><span>Decision made.</span></h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-index">01</span><span class="step-icon icon-pick"
+            aria-hidden="true">◎</span>
+          <h3>Pick your coin</h3>
+          <p>Choose a currency from the collection and give your toss a little character.</p>
+        </article>
+        <article class="step-card"><span class="step-index">02</span><span class="step-icon icon-toss"
+            aria-hidden="true">↗</span>
+          <h3>Give it a toss</h3>
+          <p>A satisfying flip, a moment of suspense, and one clear answer.</p>
+        </article>
+        <article class="step-card"><span class="step-index">03</span><span class="step-icon icon-history"
+            aria-hidden="true">⌁</span>
+          <h3>Keep the story</h3>
+          <p>Look back at your recent flips and see how chance has been treating you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection-section" id="collection" aria-labelledby="collection-title">
+      <div class="wrap collection-layout">
+        <div class="collection-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A pocketful of places</p>
+          <h2 id="collection-title">A world of coins.<br><span>One tap away.</span></h2>
+          <p>Take your pick from eight currency-inspired coins. Start with the Indian rupee, then collect and equip more
+            as you play.</p>
+          <div class="collection-list" role="list" aria-label="Coin collection">
+            <button class="country-chip is-selected" type="button" data-coin="india" aria-pressed="true"><span>₹</span>
+              India</button>
+            <button class="country-chip" type="button" data-coin="usa" aria-pressed="false"><span>$</span> United
+              States</button>
+            <button class="country-chip" type="button" data-coin="euro" aria-pressed="false"><span>€</span>
+              Euro</button>
+            <button class="country-chip" type="button" data-coin="uk" aria-pressed="false"><span>£</span> United
+              Kingdom</button>
+            <button class="country-chip" type="button" data-coin="japan" aria-pressed="false"><span>¥</span>
+              Japan</button>
+            <button class="country-chip" type="button" data-coin="canada" aria-pressed="false"><span>$</span>
+              Canada</button>
+            <button class="country-chip" type="button" data-coin="australia" aria-pressed="false"><span>$</span>
+              Australia</button>
+            <button class="country-chip" type="button" data-coin="china" aria-pressed="false"><span>¥</span>
+              China</button>
+          </div>
+          <p class="collection-note"><span class="note-mark">↗</span> Tap a place to see its coin in the demo.</p>
+        </div>
+        <div class="collection-card">
+          <div class="collection-card-top"><span>THE COIN SHELF</span><span>01 — 08</span></div>
+          <div class="mini-coins" aria-hidden="true">
+            <span class="mini-coin mini-rupee">₹</span><span class="mini-coin mini-dollar">$</span><span
+              class="mini-coin mini-euro">€</span><span class="mini-coin mini-pound">£</span><span
+              class="mini-coin mini-yen">¥</span><span class="mini-coin mini-aussie">A$</span><span
+              class="mini-coin mini-maple">✳</span><span class="mini-coin mini-yuan">¥</span>
+          </div>
+          <div class="collection-card-caption"><span class="caption-icon">✦</span><span><strong>Make every toss your
+                own</strong><small>Collect a coin. Pick your side. Let it fly.</small></span><span
+              class="caption-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap credit-section" aria-labelledby="credit-title">
+      <div class="credit-card">
+        <div class="credit-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Keep the flips coming</p>
+          <h2 id="credit-title">A little credit<br>for every call.</h2>
+          <p>Start with one credit. Each toss uses one. When you’re ready for more, watch a rewarded ad and get five
+            credits.</p>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.toss.cointoss" target="_blank"
+            rel="noreferrer">Start flipping <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="credit-visual" aria-label="One starting credit plus five credits after a rewarded ad">
+          <div class="credit-stack"><span class="credit-orbit"></span><span class="credit-token token-one">1</span><span
+              class="plus">+</span><span class="credit-token token-five">5</span></div>
+          <div class="credit-labels"><span>START HERE</span><span>WATCH &amp; EARN</span></div>
+          <span class="credit-spark credit-spark-one" aria-hidden="true">✦</span><span
+            class="credit-spark credit-spark-two" aria-hidden="true">✧</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Good to know</p>
+          <h2 id="faq-title">A few quick<br><span>answers.</span></h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How does a toss work?<span aria-hidden="true">+</span></summary>
+            <p>Tap Toss and the coin flips to heads or tails. The result is added to your recent history.</p>
+          </details>
+          <details>
+            <summary>How do credits work?<span aria-hidden="true">+</span></summary>
+            <p>You start with one credit. A toss costs one credit. Completing a rewarded ad adds five credits.</p>
+          </details>
+          <details>
+            <summary>Can I use different coins?<span aria-hidden="true">+</span></summary>
+            <p>Yes. The shop has currency-inspired coins for India, the US, the euro area, the UK, Japan, Canada,
+              Australia and China. Some coins can be unlocked with credits.</p>
+          </details>
+          <details>
+            <summary>Where can I get Coin Toss?<span aria-hidden="true">+</span></summary>
+            <p>Coin Toss is available for Android on Google Play.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta wrap" aria-labelledby="final-title">
+      <span class="final-coin final-coin-left" aria-hidden="true">₹</span><span class="final-coin final-coin-right"
+        aria-hidden="true">$</span>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Ready when you are</p>
+      <h2 id="final-title">Make the call.<br><span>Enjoy the flip.</span></h2>
+      <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.toss.cointoss"
+        target="_blank" rel="noreferrer">
+        <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4.4 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2L13 12 4.4 2.6Z" fill="#35c27b" />
+          <path d="m15.2 14.2-2.2-2.2 2.2-2.2 4.4 2.5c.7.4.7 1 0 1.4l-4.4 2.5-2.2-2.2 2.2-1.8Z" fill="#f6c445" />
+          <path d="m4.4 2.6 10.8 6.2-2.2 2.2-8.6-8.4Z" fill="#4da8ff" />
+          <path d="m4.4 21.4 10.8-6.2-2.2-2.2-8.6 8.4Z" fill="#ec6573" />
+        </svg>
+        <span><small>Available on</small>Google Play</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark"
+        aria-hidden="true"><span>₹</span></span><span>coin toss<span class="brand-period">.</span></span></a>
+    <span class="footer-copy">A little chance. A lot of fun.</span>
+    <a class="back-top" href="#top">Back to top ↑</a>
+    <span class="copyright">© <span id="year"></span> Coin Toss</span>
+  </footer>
+</body>
+
+</html>
